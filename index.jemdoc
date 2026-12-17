@@ -26,8 +26,9 @@ My research interests are in the broad areas of *systems and networking, cloud a
 - AI for Cloud and AI Infrastructure
 
 == News
-- *2026/09.* [https://arxiv.org/abs/2607.00466 ELDR] and [index.html OpenNetLab] got accepted at ATC 2026.
-- *2026/08.* [https://arxiv.org/abs/2509.26520 M-MoE], [https://arxiv.org/pdf/2510.18909 ODiS], and [https://arxiv.org/abs/2606.26669 SKILL-DISCO] got accepted at EMNLP 2026.
+- *2026/12.* [publications.html TracePrism], [https://arxiv.org/abs/2609.13058 ESRL] and [https://arxiv.org/abs/2611.17563 Learning Through Self-Disagreement] got accepted at ICLR 2027.
+- *2026/09.* [https://dl.acm.org/doi/full/10.1145/3828523.3857077 ELDR] and [https://dl.acm.org/doi/10.1145/3828523.3857037 OpenNetLab] got accepted at ATC 2026.
+- *2026/08.* [https://aclanthology.org/2026.emnlp-main.1449/ M-MoE], [https://aclanthology.org/2026.findings-emnlp.1931/ ODiS], and [https://aclanthology.org/2026.findings-emnlp.2260/ SKILL-DISCO] got accepted at EMNLP 2026.
 - *2026/05.* [https://www.microsoft.com/en-us/research/publication/tqp-bridging-ml-compilers-and-analytical-query-processing-on-gpus/ TQP\+\+] got accepted at VLDB 2026 Industry Track.
 - *2026/05.* [https://arxiv.org/abs/2602.07457 Clean-PR] and [https://arxiv.org/html/2510.08008v1 Orthogonal Growth of MoE] got accepted at ICML 2026.
 - *2026/04.* [https://www.microsoft.com/en-us/research/publication/coddspeed-hardware-accelerated-query-processing-in-microsoft-fabric/?msockid=05f45282500b68810235445a51266977 CoddSpeed] got received the *Best Industrial Paper* at [https://2026.sigmod.org/sigmod_awards.shtml SIGMOD 2026]!
@@ -72,8 +73,8 @@ Distributed Deep Learning] received the *Best Paper Award* at [https://sites.goo
 - *2022/04.* [publications/moneo-icc22.pdf Moneo] got accepted at ICC 2022 and OSR 2022.
 
 == Selected Papers ([publications.html Full List])
-- [https://arxiv.org/abs/2607.00466 ATC'26] ELDR: Expert-Locality-Aware Decode Routing for PD-Disaggregated MoE Serving
-- [index.html ATC'26] OpenNetLab: An Open Platform for AI-Based Bandwidth Estimation in Real-Time Communications
+- [https://dl.acm.org/doi/full/10.1145/3828523.3857077 ATC'26] ELDR: Expert-Locality-Aware Decode Routing for PD-Disaggregated MoE Serving
+- [https://dl.acm.org/doi/10.1145/3828523.3857037 ATC'26] OpenNetLab: An Open Platform for AI-Based Bandwidth Estimation in Real-Time Communications
 - [https://www.microsoft.com/en-us/research/publication/tqp-bridging-ml-compilers-and-analytical-query-processing-on-gpus/ VLDB'26] TQP\+\+: Bridging ML Compilers and Analytical Query Processing on GPUs
 - [https://arxiv.org/abs/2602.07457 ICML'26] Pull Requests as a Training Signal for Repo-Level Code Editing
 - [https://arxiv.org/html/2510.08008v1 ICML'26] Beyond Sunk Costs: Boosting LLM Pre-training Efficiency via Orthogonal Growth of Mixture-of-Experts
